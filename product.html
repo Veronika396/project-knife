@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZLATMAX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+    <div class="header__top">
+      <div class="container header__top-inner">
+        <nav class="top-nav">
+          <a href="#" class="top-nav__link">Про нас</a>
+          <a href="#" class="top-nav__link">Оплата та доставка</a>
+          <a href="#" class="top-nav__link">Новини</a>
+          <a href="#" class="top-nav__link">Контакти</a>
+        </nav>
+
+        <a href="#" class="user-account">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"/>
+          </svg>
+          <span>Особистий кабінет</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="header__body">
+      <div class="container header__body-inner">
+        <div class="header__left">
+          <a href="#" class="logo" aria-label="ZLATMAX">
+            <span class="logo__text">ZLATMAX</span>
+            <svg class="logo__blade" width="84" height="10" viewBox="0 0 84 10" fill="none">
+              <path d="M2 5.5C28 4.5 56 2 82 1C75 6.5 58 9 34 8.5C19 8.2 8 7 2 5.5Z" fill="#141414"/>
+            </svg>
+          </a>
+
+          <form class="search-form" action="#">
+            <button type="submit" class="search-form__btn" aria-label="Пошук">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="7.5"/>
+                <path d="M20.5 20.5L16.5 16.5"/>
+              </svg>
+            </button>
+            <input type="text" class="search-form__input" placeholder="Пошук">
+          </form>
+        </div>
+
+        <div class="header__actions">
+          <div class="location">
+            <svg width="16" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z"/>
+              <circle cx="12" cy="9.5" r="2.5"/>
+            </svg>
+            <span>Київ</span>
+          </div>
+
+          <div class="phones">
+            <div class="phones__row">
+              <a href="tel:+380679341987" class="phones__number">+380 (67) 934-19-87</a>
+              <svg class="phones__arrow" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1.5L6 6.5L11 1.5" stroke="#E8AA31" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <a href="#" class="phones__callback">Замовити дзвінок</a>
+          </div>
+
+          <a href="#" class="action-icon" aria-label="Обране">
+            <svg width="26" height="24" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 20.3S2 13.8 2 6.8A4.8 4.8 0 0 1 6.8 2c1.9 0 3.7.9 5.2 2.6C13.5 2.9 15.3 2 17.2 2A4.8 4.8 0 0 1 22 6.8c0 7-10 13.5-10 13.5Z"/>
+            </svg>
+          </a>
+
+          <a href="#" class="cart">
+            <div class="cart__icon">
+              <svg width="28" height="26" viewBox="0 0 26 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M1 2h3.5l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h10.8a1.5 1.5 0 0 0 1.4-1.1L23 6H6"/>
+                <circle cx="9.5" cy="20.5" r="1.5"/>
+                <circle cx="18.5" cy="20.5" r="1.5"/>
+              </svg>
+            </div>
+            <div class="cart__info">
+              <span class="cart__sum">0 ₴</span>
+              <span class="cart__link">Оформити замовлення</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header__catalog">
+      <div class="container">
+        <ul class="catalog-menu">
+          <li class="catalog-menu__item">
+            <a href="#" class="catalog-menu__link catalog-menu__link--active">Каталог ножів</a>
+          </li>
+          <li class="catalog-menu__item">
+            <a href="#" class="catalog-menu__link">Клинкова зброя</a>
+          </li>
+          <li class="catalog-menu__item">
+            <a href="#" class="catalog-menu__link">Сувенірні вироби</a>
+          </li>
+          <li class="catalog-menu__item">
+            <a href="#" class="catalog-menu__link">Ліхтарі ARMYTEK</a>
+          </li>
+          <li class="catalog-menu__item">
+            <a href="#" class="catalog-menu__link">Супутні товари</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+          <section class="hits-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Схожі товари</h2>
+                    <a href="#" class="section-link">
+                        <span>Перейти до каталогу</span>
+                        <svg width="8" height="14" viewBox="0 0 8 14" fill="none">
+                            <path d="M1 1L7 7L1 13" stroke="#E8AA31" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="products-grid" id="hits-grid"></div>
+
+                <div class="slider-dots" id="hits-dots"></div>
+            </div>
+        </section>
+  </main>
+
+  <footer class="footer">
+    
+    <div class="footer__banner">
+      <div class="container">
+        <h2 class="footer__banner-title">Інтернет-магазин ножів ZLATMAX</h2>
+        <p class="footer__banner-text">
+          У каталозі ZLATMAX представлені ножі та спорядження для кухні, господарських справ, туризму, риболовлі й полювання. Почніть із призначення ножа: різні завдання потребують різних інструментів. Для повсякденного використання важливі зручність руків'я, контроль під час різання та безпечне зберігання. Порівнюйте підтверджені характеристики конкретної моделі: форму й розміри клинка, матеріал сталі, будову руків'я та вимоги до догляду. Складані й метальні моделі добирайте з урахуванням умов використання, навичок і правил безпеки. Вища ціна сама по собі не гарантує кращого вибору. Щоб звузити пошук, визначте свої завдання та порівняйте відповідні моделі. Гарантію, умови повернення, оплати й доставки уточнюйте у продавця перед купівлею.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer__main">
+      <div class="container">
+        
+        <div class="footer__grid">
+          <div class="footer__col">
+            <h3 class="footer__heading">ІНФОРМАЦІЯ</h3>
+            <ul class="footer__list">
+              <li>
+                <a href="#">
+                  <span>Як обрати ніж</span>
+                  <span>для дому та подорожей</span>
+                  <span>в Україні</span>
+                </a>
+              </li>
+              <li><a href="#">Ножові сталі</a></li>
+              <li><a href="#">Про нас</a></li>
+              <li>
+                <a href="#">
+                  <span>Умови оплати</span>
+                  <span>та доставки</span>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <span>Політика</span>
+                  <span>конфіденційності</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__heading">СЛУЖБА ПІДТРИМКИ</h3>
+            <ul class="footer__list">
+              <li><a href="#">Контактна інформація</a></li>
+              <li><a href="#">Повернення товару</a></li>
+              <li><a href="#">Мапа сайту</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__heading">ДОДАТКОВО</h3>
+            <ul class="footer__list">
+              <li><a href="#">Подарункові сертифікати</a></li>
+              <li><a href="#">Партнери</a></li>
+              <li><a href="#">Товари зі знижкою</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__heading">ОСОБИСТИЙ КАБІНЕТ</h3>
+            <ul class="footer__list">
+              <li><a href="#">Особистий кабінет</a></li>
+              <li><a href="#">Історія замовлень</a></li>
+              <li><a href="#">Мої закладки</a></li>
+              <li><a href="#">Розсилка новин</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="footer__divider">
+
+        <div class="footer__grid">
+          <div class="footer__col">
+            <h3 class="footer__heading">КОНТАКТИ (ДЕМО)</h3>
+            <ul class="footer__contacts">
+              <li>
+                <i class="bi bi-telephone contact-icon"></i>
+                <a href="tel:+380679341987">+380 (67) 934-19-87</a>
+              </li>
+              <li>
+                <i class="bi bi-clock contact-icon"></i>
+                <div class="contact-lines">
+                  <span>Пн-Пт</span>
+                  <span>09:00–18:00 (Київ)</span>
+                </div>
+              </li>
+              <li>
+                <i class="bi bi-geo-alt contact-icon"></i>
+                <div class="contact-lines">
+                  <span>Київ,</span>
+                  <span>вул. Прикладна, 1</span>
+                  <span>(демоадреса)</span>
+                </div>
+              </li>
+              <li>
+                <i class="bi bi-envelope contact-icon"></i>
+                <a href="mailto:info@example.com">info@example.com</a>
+              </li>
+            </ul>
+
+            <div class="footer__socials">
+              <a href="#" class="social-btn social-btn--fb" aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a href="#" class="social-btn social-btn--vb" aria-label="Viber">
+                <i class="bi bi-telephone-fill"></i>
+              </a>
+              <a href="#" class="social-btn social-btn--tg" aria-label="Telegram">
+                <i class="bi bi-telegram"></i>
+              </a>
+              <a href="#" class="social-btn social-btn--wa" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__heading">КОРИСНІ ПОСИЛАННЯ</h3>
+            <ul class="footer__list">
+              <li><a href="#">Способи оплати та доставки</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__heading">ПРО ПОВЕРНЕННЯ</h3>
+            <p class="footer__note">
+              Перед купівлею ознайомтеся з умовами повернення товару. Строки та порядок повернення уточнюйте <a href="#" class="text-accent">у продавця.</a>
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__heading">РОЗСИЛКА НОВИН</h3>
+            <p class="footer__sub-text">Підпишіться на новини!</p>
+            <form class="subscribe-form" action="#">
+              <div class="subscribe-form__group">
+                <input type="email" placeholder="info@example.com" required>
+                <button type="submit" aria-label="Підписатися">
+                  <i class="bi bi-chevron-right"></i>
+                </button>
+              </div>
+              <label class="subscribe-form__checkbox">
+                <input type="checkbox" required>
+                <span>Я прочитав умови угоди та погоджуюся з ними</span>
+              </label>
+            </form>
+          </div>
+        </div>
+
+        <hr class="footer__divider">
+
+        <div class="footer__bottom">
+          <div class="footer__disclaimer">
+            <p>Ціни, наявність, рейтинги, знижки, бонуси та контакти — демонстраційні дані.</p>
+            <p>Фото й описи моделей звірено з джерелами виробників та продавців.</p>
+            <p>Макет не є публічною офертою.</p>
+          </div>
+          <div class="footer__copyright">
+            ZLATMAX — магазин ножів та спорядження
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </footer>
+<script src="app.js"></script>
+</body>
+</html>
